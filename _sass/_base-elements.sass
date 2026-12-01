@@ -801,7 +801,7 @@ body.image-modal-open
   color: $white
   font-variant-numeric: tabular-nums
 
-#image-expand-modal .modal-close
+#image-expand-modal .modal-close, #prototype-expand-modal .modal-close
   width: 2em
   height: 2em
   position: fixed
@@ -809,10 +809,12 @@ body.image-modal-open
   right: 1.25rem
   z-index: 1
   display: flex
+  flex-direction: row
   justify-content: center
   align-items: center
   padding: 0
   border: none
+  border-radius: 0
   background: transparent
   color: $white
   cursor: pointer
@@ -820,7 +822,7 @@ body.image-modal-open
   i
     font-size: 1.5em
 
-.modal-zoom-controls button:focus-visible, #image-expand-modal .modal-close:focus-visible
+.modal-zoom-controls button:focus-visible, #image-expand-modal .modal-close:focus-visible, #prototype-expand-modal .modal-close:focus-visible
   outline: 2px solid $white
   outline-offset: 3px
 
