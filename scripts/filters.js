@@ -98,7 +98,7 @@ filterButtons.forEach(button => {
         // remove any previous filter id
         panel.removeAttribute('id');
         if (filterValue && filterValue !== 'all') {
-          panel.id = filterValue; // your CSS uses #work / #side selectors
+          panel.id = filterValue; 
         }
       });
     });
